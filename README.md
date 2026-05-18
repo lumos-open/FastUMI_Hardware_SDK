@@ -79,7 +79,7 @@ xv/                                   # FastUMI Core SDK (XV SDK & ROS Support)
    ```
    
 3. **Checking FastUMI Status**
-Sampling analysis of device collection data can be performed via [FastUMI Monitor Tool] (https://github.com/FastUMIRobotics/FastUMI_Monitor_Tool) to see if the device‘s operational status is normal.
+Sampling analysis of device collection data can be performed via [FastUMI Monitor Tool] (https://github.com/lumos-open/FastUMI_Monitor_Tool) to see if the device‘s operational status is normal.
 ---
 
 

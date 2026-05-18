@@ -79,7 +79,7 @@ xv/                                   # FastUMI 核心 SDK（XV SDK & ROS 支持
    ```
    
 3. **检查FastUMI状态**
-可通过[FastUMI Monitor Tool](https://github.com/FastUMIRobotics/FastUMI_Monitor_Tool)对设备采集数据进行采样分析，查看设备运行状态是否正常。
+可通过[FastUMI Monitor Tool](https://github.com/lumos-open/FastUMI_Monitor_Tool)对设备采集数据进行采样分析，查看设备运行状态是否正常。
 ---
 
 
